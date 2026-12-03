@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Universal Softphone</string>
+    <string name="dialer_label">Softphone Dialer</string>
+    <string name="shortcut_dialer_short">Dialer</string>
+    <string name="shortcut_dialer_long">Open Smart Dialer</string>
+    <string name="shortcut_network_short">Network</string>
+    <string name="shortcut_network_long">Network Quality Dashboard</string>
+    <string name="shortcut_recents_short">Recents</string>
+    <string name="shortcut_recents_long">View Call History</string>
+    <string name="notification_channel_incoming_calls">Incoming Calls</string>
+    <string name="notification_channel_active_calls">Active &amp; Background Calls</string>
+    <string name="notification_channel_sip_service">SIP Background Listener</string>
+    <string name="notification_channel_reminders">Call Reminders</string>
+</resources>

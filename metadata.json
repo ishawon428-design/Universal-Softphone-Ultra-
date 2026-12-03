@@ -1,0 +1,6 @@
+{
+  "name": "Universal Softphone",
+  "description": "Hybrid Android SIM Telecom and SIP/VoIP calling application with smart routing, live network quality telemetry, audio optimization, analytics, biometric security, and encrypted backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

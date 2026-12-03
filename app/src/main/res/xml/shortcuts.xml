@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="open_dialer"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_dialer_short"
+        android:shortcutLongLabel="@string/shortcut_dialer_long">
+        <intent
+            android:action="com.aistudio.universalsoftphone.ACTION_OPEN_DIALER"
+            android:targetPackage="com.aistudio.universalsoftphone.vxqmnt"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="open_network"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_network_short"
+        android:shortcutLongLabel="@string/shortcut_network_long">
+        <intent
+            android:action="com.aistudio.universalsoftphone.ACTION_OPEN_NETWORK"
+            android:targetPackage="com.aistudio.universalsoftphone.vxqmnt"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="open_recents"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_recents_short"
+        android:shortcutLongLabel="@string/shortcut_recents_long">
+        <intent
+            android:action="com.aistudio.universalsoftphone.ACTION_OPEN_RECENTS"
+            android:targetPackage="com.aistudio.universalsoftphone.vxqmnt"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>
